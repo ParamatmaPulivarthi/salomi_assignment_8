@@ -1,0 +1,2 @@
+# salomi_assignment_8
+list_in_friend_names
